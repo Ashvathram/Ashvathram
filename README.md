@@ -14,7 +14,7 @@ CSE undergraduate at **SASTRA Deemed to be University** (graduating 2027), build
 | Project | What it is | Result |
 |---|---|---|
 | **[FADNet](https://huggingface.co/spaces/Raminnit/FADNet-Thermal-Detection)** | YOLOv11m with CoordAttention, SE attention and WIoU-v3 loss for solar thermal defect detection; shipped as FastAPI + React in Docker | **91.51% mAP@0.5**, beats HOTSPOT-YOLO |
-| **TriModal-PVNet** | Fuses electroluminescence, thermal and RGB imagery with cross-attention adapters | **Macro-F1 0.914** on 21 classes |
+| **TriModal-PVNet** | 21-class solar fault classification from EL, thermal and RGB imagery with three modality-isolated ConvNeXtV2 + CBAM branches | Macro-F1 **98.5% EL · 94.1% RGB · 84.5% IR** |
 | **[Grantha PG-OCR](https://github.com/Ashvathram/grantha-pg-ocr)** | PostgreSQL-native OCR for palm-leaf manuscripts using pgvector, TSVECTOR and JSONB | **5th nationally**, GDG Stack Unknown |
 | **[Hybrid-Search RAG](https://github.com/Ashvathram/rag_project)** | Document Q&A with citations; pgvector + full-text search via reciprocal rank fusion, with a labelled retrieval eval | recall@1 **0.66 → 0.76** on large chunks |
 | **[MuJoCo RL](https://github.com/Ashvathram/Reinforcement_Learning)** | PPO trained from scratch on HalfCheetah, Ant and Walker2d | Matches SB3 baselines |
