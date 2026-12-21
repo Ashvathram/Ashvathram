@@ -18,7 +18,7 @@ USER = "Ashvathram"
 README = Path(__file__).resolve().parent.parent / "README.md"
 START, END = "<!--LOG:START-->", "<!--LOG:END-->"
 SKIP_REPOS = {USER, "neetcode-submissions"}  # profile repo itself; auto-synced solutions
-MAX_REPOS, MAX_LINES, MSG_WIDTH, PER_REPO = 8, 8, 50, 2
+MAX_REPOS, MAX_LINES, MSG_WIDTH, PER_REPO = 8, 8, 42, 2
 
 
 def get(url: str):
