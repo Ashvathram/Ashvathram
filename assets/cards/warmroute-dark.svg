@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-labelledby="t d">
+<title id="t">WarmRoute</title>
+<desc id="d">Live space counts for every warming center and shelter on one map, so nobody walks across town to a full door. Staff update in two taps. ask in plain words → Bedrock picks real sites. Built with Lambda, DynamoDB, Bedrock, SAM, Leaflet.</desc>
+<rect x="0.5" y="0.5" width="439" height="251" rx="12" fill="#0b0f14" stroke="#243040"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<text x="24" y="38" font-size="13" fill="#7aa2f7">~/warmroute</text>
+<text x="416" y="38" font-size="11" fill="#8b949e" text-anchor="end" letter-spacing="1">AWS · SOCIAL GOOD</text>
+<text x="24" y="74" font-size="22" font-weight="700" fill="#e6edf3">WarmRoute</text>
+<text x="24" y="104" font-size="13" fill="#8b949e">Live space counts for every warming center and</text><text x="24" y="124" font-size="13" fill="#8b949e">shelter on one map, so nobody walks across town to</text><text x="24" y="144" font-size="13" fill="#8b949e">a full door. Staff update in two taps.</text>
+<rect x="24" y="162" width="392" height="26" rx="6" fill="#0f2a20"/>
+<text x="34" y="179" font-size="12.5" font-weight="600" fill="#38e8a0">▸ ask in plain words → Bedrock picks real sites</text>
+<line x1="24" y1="208" x2="416" y2="208" stroke="#243040"/>
+<text x="24" y="232" font-size="11.5" fill="#8b949e">Lambda  ·  DynamoDB  ·  Bedrock  ·  SAM  ·  Leaflet</text>
+</g>
+</svg>

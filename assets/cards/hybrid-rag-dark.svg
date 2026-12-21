@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-labelledby="t d">
+<title id="t">Hybrid-Search RAG</title>
+<desc id="d">Ask questions about your PDFs and get answers built only from retrieved passages, each cited with a clickable [n] marker. recall@1 0.66 → 0.76 on large chunks. Built with FastAPI, pgvector, Ollama, React, TypeScript.</desc>
+<rect x="0.5" y="0.5" width="439" height="251" rx="12" fill="#0b0f14" stroke="#243040"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<text x="24" y="38" font-size="13" fill="#7aa2f7">~/hybrid-rag</text>
+<text x="416" y="38" font-size="11" fill="#8b949e" text-anchor="end" letter-spacing="1">RETRIEVAL · FULL-STACK</text>
+<text x="24" y="74" font-size="22" font-weight="700" fill="#e6edf3">Hybrid-Search RAG</text>
+<text x="24" y="104" font-size="13" fill="#8b949e">Ask questions about your PDFs and get answers</text><text x="24" y="124" font-size="13" fill="#8b949e">built only from retrieved passages, each cited</text><text x="24" y="144" font-size="13" fill="#8b949e">with a clickable [n] marker.</text>
+<rect x="24" y="162" width="392" height="26" rx="6" fill="#0f2a20"/>
+<text x="34" y="179" font-size="12.5" font-weight="600" fill="#38e8a0">▸ recall@1 0.66 → 0.76 on large chunks</text>
+<line x1="24" y1="208" x2="416" y2="208" stroke="#243040"/>
+<text x="24" y="232" font-size="11.5" fill="#8b949e">FastAPI  ·  pgvector  ·  Ollama  ·  React  ·  TypeScript</text>
+</g>
+</svg>

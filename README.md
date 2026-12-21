@@ -1,30 +1,74 @@
-### Hi, I'm Ashvathram 👋
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="860" alt="Terminal: whoami prints 'Ashvathram B, CSE at SASTRA, class of 2027, ML models and the systems around them'. focus.txt reads 'vision for solar faults, RL for legged robots, RAG on Postgres'. STATUS reads 'open to SWE and ML internships'.">
+</picture>
+</div>
 
-CSE undergraduate at **SASTRA Deemed to be University** (graduating 2027), building ML models and the production systems around them: FastAPI, React, Docker and PostgreSQL.
+I'm a CSE undergrad at **SASTRA Deemed to be University** (class of 2027). I build ML models **and** the production systems around them. My research is computer vision for solar panel faults and reinforcement learning for legged robots: as Core Team Lead at the SASTRA Robotics Club, I lead RL research for our quadruped. When a model works, I ship it with FastAPI, React, PostgreSQL, Docker and AWS.
 
-- 🔭 Research focus: **computer vision** for solar panel defect detection and **reinforcement learning** for legged locomotion
-- 🤖 Core Team Lead at the SASTRA Robotics Club, leading RL research for a quadruped robot
-- 🌱 Open to **software engineering and ML internships**
-- 🌐 Portfolio: **[ashvathram.github.io](https://ashvathram.github.io)**
+### `❯ ls ~/selected-work`
 
----
+<p align="center">
+<a href="https://huggingface.co/spaces/Raminnit/FADNet-Thermal-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fadnet-dark.svg"><img src="assets/cards/fadnet-light.svg" width="49%" alt="FADNet: YOLOv11m-based solar thermal defect detector, 91.51% mAP@0.5. Opens the live demo."></picture></a>
+<a href="https://github.com/Ashvathram/WinterHacks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/warmroute-dark.svg"><img src="assets/cards/warmroute-light.svg" width="49%" alt="WarmRoute: live warming-center space map on AWS with an Amazon Bedrock assistant. Opens the repository."></picture></a>
+<a href="https://github.com/Ashvathram/grantha-pg-ocr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/grantha-pg-ocr-dark.svg"><img src="assets/cards/grantha-pg-ocr-light.svg" width="49%" alt="Grantha PG-OCR: palm-leaf manuscript OCR, translation and search running entirely inside PostgreSQL. 5th nationally at GDG Stack Unknown. Opens the repository."></picture></a>
+<a href="https://github.com/Ashvathram/rag_project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hybrid-rag-dark.svg"><img src="assets/cards/hybrid-rag-light.svg" width="49%" alt="Hybrid-Search RAG: document Q&A with cited answers; hybrid search lifts recall@1 from 0.66 to 0.76 on large chunks. Opens the repository."></picture></a>
+</p>
 
-#### Selected projects
+<p align="center"><sub>
+try them live → <a href="https://huggingface.co/spaces/Raminnit/FADNet-Thermal-Detection">FADNet demo</a> · <a href="https://main.d2am2mflxir1bs.amplifyapp.com">WarmRoute</a> · <a href="https://spotify-taste-alxpezrachcakrprmwwyq5.streamlit.app/">Spotify Taste</a> · <a href="https://ashvathram.github.io">portfolio</a>
+</sub></p>
 
-| Project | What it is | Result |
+### `❯ ls ~/more`
+
+| Project | What it is | Note |
 |---|---|---|
-| **[FADNet](https://huggingface.co/spaces/Raminnit/FADNet-Thermal-Detection)** | YOLOv11m with CoordAttention, SE attention and WIoU-v3 loss for solar thermal defect detection; shipped as FastAPI + React in Docker | **91.51% mAP@0.5**, beats HOTSPOT-YOLO |
-| **TriModal-PVNet** | 21-class solar fault classification from EL, thermal and RGB imagery with three modality-isolated ConvNeXtV2 + CBAM branches | Macro-F1 **98.5% EL · 94.1% RGB · 84.5% IR** |
-| **[Grantha PG-OCR](https://github.com/Ashvathram/grantha-pg-ocr)** | PostgreSQL-native OCR for palm-leaf manuscripts using pgvector, TSVECTOR and JSONB | **5th nationally**, GDG Stack Unknown |
-| **[Hybrid-Search RAG](https://github.com/Ashvathram/rag_project)** | Document Q&A with citations; pgvector + full-text search via reciprocal rank fusion, with a labelled retrieval eval | recall@1 **0.66 → 0.76** on large chunks |
-| **[MuJoCo RL](https://github.com/Ashvathram/Reinforcement_Learning)** | PPO trained from scratch on HalfCheetah, Ant and Walker2d | Matches SB3 baselines |
+| **TriModal-PVNet** | 21-class solar fault classification from EL, thermal and RGB images, using three modality-isolated ConvNeXt V2 + CBAM branches | Macro-F1 **98.5% EL · 94.1% RGB · 84.5% IR** · paper under submission |
+| **[MuJoCo RL](https://github.com/Ashvathram/Reinforcement_Learning)** | PPO agent for MuJoCo's HalfCheetah with Stable-Baselines3, plus a log of every setup problem and its fix | Where my RL work started |
+| **[OS Visualizer](https://github.com/Ashvathram/OS-Visualizer)** | Step-through simulations of CPU scheduling, memory allocation and deadlock detection | Streamlit web app + pygame desktop app |
+| **[Spotify Taste](https://github.com/Ashvathram/spotify-taste)** | Clusters my listening history into five mood personas and maps my taste in 2D with UMAP | [Live app](https://spotify-taste-alxpezrachcakrprmwwyq5.streamlit.app/) |
+| **[Black-Scholes pricer](https://github.com/Ashvathram/Quant)** | European option pricer with all five Greeks; checks its own math on every run | Single file, no setup |
+| **[GharCheck](https://github.com/Ashvathram/GharCheck)** | Concept for scanning a rental flat with your phone before signing, and protecting your deposit after | iQOO Builders Cup 2026 · Round 1 |
 
-#### Tools I use
+### `❯ cat stack.yml`
 
-**ML:** PyTorch · OpenCV · YOLOv11 · ConvNeXt V2 · Hugging Face · Stable-Baselines3 · MuJoCo · Gymnasium
-**Backend & data:** Python · C++ · SQL · FastAPI · PostgreSQL · pgvector · Docker · Linux
-**Frontend:** React · TypeScript · Vite
+```yaml
+ml:        [PyTorch, OpenCV, YOLOv11, ConvNeXt V2, timm, Hugging Face]
+rl:        [Stable-Baselines3, MuJoCo, Gymnasium]
+backend:   [Python, C++, SQL, FastAPI, PostgreSQL, pgvector, Docker, Linux]
+cloud:     [AWS Lambda, DynamoDB, Bedrock, SAM, Amplify]
+frontend:  [React, TypeScript, Vite, vanilla JS]
+llm:       [Ollama, Claude API, Gemini]
+```
 
-#### Reach me
+### `❯ git log`
 
-[LinkedIn](https://www.linkedin.com/in/ashvathram-b) · [Email](mailto:ashvath004@gmail.com) · [Portfolio](https://ashvathram.github.io)
+<!--LOG:START-->
+```console
+$ git log --oneline   # my latest public commits, refreshed daily
+531a9ae  2026-12-19  WinterHacks           Add who-can-stay filters and stale-count warnings…
+bdd46ae  2026-12-19  WinterHacks           Add live Amplify link
+c90adfc  2026-12-17  OS-Visualizer         OS Visualizer: CPU scheduling, memory allocation…
+00c6089  2026-12-15  GharCheck             Add GharCheck concept README for iQOO Builders Cu…
+3024283  2026-12-15  Ashvathram.github.io  Show shared vs isolated backbone result in TriMod…
+1f01657  2026-12-15  Ashvathram.github.io  Correct TriModal-PVNet description and metrics to…
+613c2ac  2026-12-14  rag_project           Add hybrid-search RAG app with retrieval eval
+d200c03  2026-07-18  Quant                 Initial commit: Black-Scholes option calculator w…
+```
+<!--LOG:END-->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <img src="profile-3d-contrib/profile-green.svg" width="100%" alt="3D bar chart of my GitHub contributions over the last year, with totals by language.">
+</picture>
+
+### `❯ ./contact.sh`
+
+<p>
+<a href="https://ashvathram.github.io"><img src="https://img.shields.io/badge/portfolio-ashvathram.github.io-38e8a0?style=flat-square&logo=githubpages&logoColor=white&labelColor=0b0f14" alt="Portfolio: ashvathram.github.io"></a>
+<a href="https://www.linkedin.com/in/ashvathram-b"><img src="https://img.shields.io/badge/linkedin-ashvathram--b-38e8a0?style=flat-square&labelColor=0b0f14" alt="LinkedIn: ashvathram-b"></a>
+<a href="mailto:ashvath004@gmail.com"><img src="https://img.shields.io/badge/email-ashvath004@gmail.com-38e8a0?style=flat-square&logo=gmail&logoColor=white&labelColor=0b0f14" alt="Email: ashvath004@gmail.com"></a>
+</p>
+
+<sub>Everything above is generated in this repo: <a href="scripts/build_assets.py">the SVGs</a> by a script, and <a href="scripts/update_log.py">the git log</a> and 3D graph by a daily <a href=".github/workflows/refresh.yml">workflow</a>. The only outside images are the shields.io badges above.</sub>
