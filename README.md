@@ -1,8 +1,8 @@
 <div align="center">
-<picture>
+<a href="https://ashvathram.github.io"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="860" alt="Terminal: whoami prints 'Ashvathram B, CSE at SASTRA, class of 2027, ML models and the systems around them'. focus.txt reads 'vision for solar faults, RL for legged robots, RAG on Postgres'. STATUS reads 'open to SWE and ML internships'.">
-</picture>
+  <img src="assets/hero-light.svg" width="860" alt="A maze built from the letters of my name, solving itself as walls are drawn and the goal is moved. Below it: Ashvathram B, CSE at SASTRA, class of 2027, ML models and the systems around them. Focus: vision for solar faults, RL for legged robots, RAG on Postgres. Status: open to SWE and ML internships.">
+</picture></a>
 </div>
 
 I'm a CSE undergrad at **SASTRA Deemed to be University** (class of 2027). I build ML models **and** the production systems around them. My research is computer vision for solar panel faults and reinforcement learning for legged robots: as Core Team Lead at the SASTRA Robotics Club, I lead RL research for our quadruped. When a model works, I ship it with FastAPI, React, PostgreSQL, Docker and AWS.
