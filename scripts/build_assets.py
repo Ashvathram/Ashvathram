@@ -119,6 +119,14 @@ CARDS = [
         "stack": ["PyTorch", "YOLOv11", "FastAPI", "React", "Docker"],
     },
     {
+        "slug": "pathfinder",
+        "tag": "algorithms · web app",
+        "title": "PathFinder",
+        "desc": "Draw a map and watch pathfinding algorithms explore it, or race two side by side. Lessons and a benchmark run in the browser.",
+        "metric": "18 algorithms, from A* to Q-learning",
+        "stack": ["React", "TypeScript", "Vite", "Flask"],
+    },
+    {
         "slug": "warmroute",
         "tag": "aws · social good",
         "title": "WarmRoute",
@@ -141,6 +149,14 @@ CARDS = [
         "desc": "Ask questions about your PDFs and get answers built only from retrieved passages, each cited with a clickable [n] marker.",
         "metric": "recall@1 0.66 → 0.76 on large chunks",
         "stack": ["FastAPI", "pgvector", "Ollama", "React", "TypeScript"],
+    },
+    {
+        "slug": "portfolio",
+        "tag": "interactive · demos",
+        "title": "My portfolio",
+        "desc": "Solve a maze made of my name, train an agent to balance a pole, and tune a search engine, all in your browser.",
+        "metric": "every demo is playable, no framework",
+        "stack": ["JavaScript", "Canvas", "HTML", "CSS"],
     },
 ]
 

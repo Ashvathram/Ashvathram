@@ -11,13 +11,15 @@ I'm a CSE undergrad at **SASTRA Deemed to be University** (class of 2027). I bui
 
 <p align="center">
 <a href="https://huggingface.co/spaces/Raminnit/FADNet-Thermal-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fadnet-dark.svg"><img src="assets/cards/fadnet-light.svg" width="49%" alt="FADNet: YOLOv11m-based solar thermal defect detector, 91.51% mAP@0.5. Opens the live demo."></picture></a>
-<a href="https://github.com/Ashvathram/WinterHacks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/warmroute-dark.svg"><img src="assets/cards/warmroute-light.svg" width="49%" alt="WarmRoute: live warming-center space map on AWS with an Amazon Bedrock assistant. Opens the repository."></picture></a>
+<a href="https://ashvathram.github.io/PathFinder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pathfinder-dark.svg"><img src="assets/cards/pathfinder-light.svg" width="49%" alt="PathFinder: draw a map and watch 18 pathfinding algorithms explore it. Opens the live demo."></picture></a>
+<a href="https://github.com/Ashvathram/WinterHacks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/warmroute-dark.svg"><img src="assets/cards/warmroute-light.svg" width="49%" alt="WarmRoute: warming-center space map on AWS with an Amazon Bedrock assistant. Opens the repository."></picture></a>
 <a href="https://github.com/Ashvathram/grantha-pg-ocr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/grantha-pg-ocr-dark.svg"><img src="assets/cards/grantha-pg-ocr-light.svg" width="49%" alt="Grantha PG-OCR: palm-leaf manuscript OCR, translation and search running entirely inside PostgreSQL. 5th nationally at GDG Stack Unknown. Opens the repository."></picture></a>
 <a href="https://github.com/Ashvathram/rag_project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hybrid-rag-dark.svg"><img src="assets/cards/hybrid-rag-light.svg" width="49%" alt="Hybrid-Search RAG: document Q&A with cited answers; hybrid search lifts recall@1 from 0.66 to 0.76 on large chunks. Opens the repository."></picture></a>
+<a href="https://ashvathram.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/portfolio-dark.svg"><img src="assets/cards/portfolio-light.svg" width="49%" alt="My portfolio: solve a maze made of my name, train an agent and tune a search engine in the browser. Opens the site."></picture></a>
 </p>
 
 <p align="center"><sub>
-try them live → <a href="https://huggingface.co/spaces/Raminnit/FADNet-Thermal-Detection">FADNet demo</a> · <a href="https://main.d2am2mflxir1bs.amplifyapp.com">WarmRoute</a> · <a href="https://spotify-taste-alxpezrachcakrprmwwyq5.streamlit.app/">Spotify Taste</a> · <a href="https://ashvathram.github.io">portfolio</a>
+try them live → <a href="https://huggingface.co/spaces/Raminnit/FADNet-Thermal-Detection">FADNet demo</a> · <a href="https://ashvathram.github.io/PathFinder/">PathFinder</a> · <a href="https://spotify-taste-alxpezrachcakrprmwwyq5.streamlit.app/">Spotify Taste</a> · <a href="https://ashvathram.github.io">interactive portfolio</a>
 </sub></p>
 
 ### `❯ ls ~/more`

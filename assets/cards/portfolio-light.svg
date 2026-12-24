@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-labelledby="t d">
+<title id="t">My portfolio</title>
+<desc id="d">Solve a maze made of my name, train an agent to balance a pole, and tune a search engine, all in your browser. every demo is playable, no framework. Built with JavaScript, Canvas, HTML, CSS.</desc>
+<rect x="0.5" y="0.5" width="439" height="251" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<text x="24" y="38" font-size="13" fill="#3a5ccc">~/portfolio</text>
+<text x="416" y="38" font-size="11" fill="#57606a" text-anchor="end" letter-spacing="1">INTERACTIVE · DEMOS</text>
+<text x="24" y="74" font-size="22" font-weight="700" fill="#1f2328">My portfolio</text>
+<text x="24" y="104" font-size="13" fill="#57606a">Solve a maze made of my name, train an agent to</text><text x="24" y="124" font-size="13" fill="#57606a">balance a pole, and tune a search engine, all in</text><text x="24" y="144" font-size="13" fill="#57606a">your browser.</text>
+<rect x="24" y="162" width="392" height="26" rx="6" fill="#e6f6ee"/>
+<text x="34" y="179" font-size="12.5" font-weight="600" fill="#0a7f50">▸ every demo is playable, no framework</text>
+<line x1="24" y1="208" x2="416" y2="208" stroke="#d0d7de"/>
+<text x="24" y="232" font-size="11.5" fill="#57606a">JavaScript  ·  Canvas  ·  HTML  ·  CSS</text>
+</g>
+</svg>
