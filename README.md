@@ -49,6 +49,7 @@ llm:       [Ollama, Claude API, Gemini]
 <!--LOG:START-->
 ```console
 $ git log --oneline   # my latest public commits, refreshed daily
+3e1a358  2026-12-26  twiggy-genie            Create README.md
 bada5b8  2026-12-24  Ashvathram.github.io    Size README images to fit two per row
 24b10c9  2026-12-24  Ashvathram.github.io    Keep the README banner in sync when it lo…
 fe3704d  2026-12-23  PathFinder              Publish the web app to GitHub Pages witho…
@@ -56,7 +57,6 @@ fe3704d  2026-12-23  PathFinder              Publish the web app to GitHub Pages
 e664fe4  2026-12-23  pathfinder-api          Run the API next to its database
 f9d980a  2026-12-23  PathFinder              Use a free address for the hosted site
 a5520d1  2026-12-21  Reinforcement_Learning  Fix clone instructions in README
-531a9ae  2026-12-19  WinterHacks             Add who-can-stay filters and stale-count…
 ```
 <!--LOG:END-->
 
